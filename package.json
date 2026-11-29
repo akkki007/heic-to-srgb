@@ -1,0 +1,31 @@
+{
+  "name": "heic-to-srgb",
+  "version": "0.1.0",
+  "description": "Open HEIC/HEIF photos in the browser, with Display P3 colours converted to sRGB and the date taken.",
+  "keywords": ["heic", "heif", "jpeg", "iphone", "browser", "display-p3", "srgb", "exif"],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/akkki007/heic-to-srgb.git"
+  },
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "types": "./dist/index.d.ts",
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsc -p .",
+    "prepack": "tsc -p ."
+  },
+  "dependencies": {
+    "heic-to": "^1.6.7"
+  },
+  "devDependencies": {
+    "typescript": "~6.0.2"
+  }
+}
